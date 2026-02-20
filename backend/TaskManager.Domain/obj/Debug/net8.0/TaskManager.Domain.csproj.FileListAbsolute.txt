@@ -1,0 +1,11 @@
+/Users/malachimccloud/Documents/DEV/task-manager/backend/TaskManager.Domain/bin/Debug/net8.0/TaskManager.Domain.deps.json
+/Users/malachimccloud/Documents/DEV/task-manager/backend/TaskManager.Domain/bin/Debug/net8.0/TaskManager.Domain.dll
+/Users/malachimccloud/Documents/DEV/task-manager/backend/TaskManager.Domain/bin/Debug/net8.0/TaskManager.Domain.pdb
+/Users/malachimccloud/Documents/DEV/task-manager/backend/TaskManager.Domain/obj/Debug/net8.0/TaskManager.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/malachimccloud/Documents/DEV/task-manager/backend/TaskManager.Domain/obj/Debug/net8.0/TaskManager.Domain.AssemblyInfoInputs.cache
+/Users/malachimccloud/Documents/DEV/task-manager/backend/TaskManager.Domain/obj/Debug/net8.0/TaskManager.Domain.AssemblyInfo.cs
+/Users/malachimccloud/Documents/DEV/task-manager/backend/TaskManager.Domain/obj/Debug/net8.0/TaskManager.Domain.csproj.CoreCompileInputs.cache
+/Users/malachimccloud/Documents/DEV/task-manager/backend/TaskManager.Domain/obj/Debug/net8.0/TaskManager.Domain.dll
+/Users/malachimccloud/Documents/DEV/task-manager/backend/TaskManager.Domain/obj/Debug/net8.0/refint/TaskManager.Domain.dll
+/Users/malachimccloud/Documents/DEV/task-manager/backend/TaskManager.Domain/obj/Debug/net8.0/TaskManager.Domain.pdb
+/Users/malachimccloud/Documents/DEV/task-manager/backend/TaskManager.Domain/obj/Debug/net8.0/ref/TaskManager.Domain.dll
